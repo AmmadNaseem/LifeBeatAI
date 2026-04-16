@@ -180,11 +180,3 @@ This project is developed as part of coursework in
 **Artificial Intelligence Applications in Healthcare**
 
 ---
-
-If you want, I can also:
-
-* Create **GitHub repo structure**
-* Add **badges + screenshots**
-* Help you deploy online 🌐
-
-Just tell me 👍
